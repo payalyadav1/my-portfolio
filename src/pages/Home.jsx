@@ -81,10 +81,19 @@ export default function Home() {
                             <h1 className="text-5xl md:text-7xl font-bold mb-4">
                                 Hi, I'm <span className="text-orange-500">Payal Yadav</span>
                             </h1>
-                            <div className="flex items-center gap-2 text-xl md:text-2xl text-gray-400 mb-6">
-                                {/* <Code className="w-6 h-6 text-orange-500"  /> */}
+                            {/* <div className="flex items-center gap-2 text-xl md:text-2xl text-gray-400 mb-6">
                                 <span>MERN Stack Developer</span>
                                 <span className="animate-pulse">|</span>
+                            </div> */}
+                            <div className="flex flex-col text-xl md:text-2xl text-gray-400 mb-6">
+                                <div className="flex items-center gap-2">
+                                    <span>MERN Stack Developer</span>
+                                    <span className="animate-pulse">|</span>
+                                </div>
+
+                                <span className="text-gray-400">
+                                    I build modern, responsive websites for businesses.
+                                </span>
                             </div>
                             <p className="text-lg text-gray-400 leading-relaxed">
                                 Crafting elegant digital experiences with <span className="text-orange-500 font-semibold">React</span>,
@@ -195,13 +204,12 @@ export default function Home() {
                         <span className="text-white"> Me</span>
                     </h2>
                     <div className="grid md:grid-cols-2 gap-12 items-center">
-           
+
 
                         <div className="space-y-8">
                             <p className="text-lg text-gray-400 leading-relaxed">
-                                I have completed a 2-year course in software development and am currently
-                                pursuing a <span className="text-white font-semibold">BCA degree</span> while
-                                working as an intern at{" "}
+                                I am a Frontend Developer currently
+                                pursuing a <span className="text-white font-semibold">BCA degree</span> and working as an intern at{" "}
                                 <span className="text-orange-500 font-semibold">
                                     WE RNS IT Solutions Pvt. Ltd.
                                 </span>
@@ -219,7 +227,8 @@ export default function Home() {
                                 <span className="text-orange-500 font-semibold">
                                     MERN Stack Developer
                                 </span>
-                                , creating impactful solutions that make a difference.
+                                ,   and help businesses build fast, modern, and user-friendly web applications that improve their
+                                online presence.
                             </p>
 
 
@@ -234,7 +243,7 @@ export default function Home() {
                                     boxShadow:
                                         "10px 10px 25px #070b15, -10px -10px 25px #101a35, 0 0 30px rgba(255, 128, 0, 0.25)"
                                 }}
-                                >
+                            >
 
                                 <div
                                     className="absolute inset-0 rounded-3xl opacity-20"
@@ -545,7 +554,7 @@ export default function Home() {
                                                     <CardTitle className="text-xl text-gray-300">Bachelor of Computer Applications (BCA)</CardTitle>
                                                     <p className="text-gray-400 mt-1">University of Technology</p>
                                                     <div className="flex items-center gap-4 text-sm text-gray-500 mt-2">
-                                                        <span>July 2023 – Present</span>
+                                                        <span>July 2023 – June 2026</span>
                                                         <span>•</span>
                                                         <span>Jaipur, India</span>
                                                     </div>
